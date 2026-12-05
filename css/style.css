@@ -3576,21 +3576,23 @@ body.cookies-accepted .cookie-consent {
     gap: 36px;
     margin-top: 56px;
     padding: 32px 36px;
-    background: var(--accent-dark);
-    color: var(--text-cream);
+    background: var(--bg-soft);
+    color: var(--text);
     text-decoration: none;
+    border: 1px solid var(--border);
     border-radius: var(--radius);
     transition: background 0.25s ease;
 }
 
 .kaminmalka-promo:hover {
-    background: #9c4d27;
+    background: var(--bg-warm);
 }
 
 .kaminmalka-promo-logo {
     width: auto;
     height: 38px;
     flex-shrink: 0;
+    filter: brightness(0);
 }
 
 .kaminmalka-promo-copy {
@@ -3605,7 +3607,7 @@ body.cookies-accepted .cookie-consent {
     font-size: 11px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--text-cream);
+    color: var(--accent);
 }
 
 .kaminmalka-promo h3 {
@@ -3614,14 +3616,14 @@ body.cookies-accepted .cookie-consent {
     font-size: 24px;
     font-weight: 600;
     line-height: 1.2;
-    color: #fff;
+    color: var(--text);
 }
 
 .kaminmalka-promo p {
     max-width: 640px;
     font-size: 15px;
     line-height: 1.7;
-    color: var(--text-cream);
+    color: var(--text-light);
 }
 
 .kaminmalka-promo-cta {
@@ -3633,7 +3635,7 @@ body.cookies-accepted .cookie-consent {
     font-size: 11px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--text-cream);
+    color: var(--accent-dark);
     text-decoration: underline;
     text-underline-offset: 3px;
 }

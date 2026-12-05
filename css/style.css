@@ -3592,7 +3592,6 @@ body.cookies-accepted .cookie-consent {
     width: auto;
     height: 38px;
     flex-shrink: 0;
-    filter: brightness(0);
 }
 
 .kaminmalka-promo-copy {

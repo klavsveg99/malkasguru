@@ -3643,10 +3643,6 @@ body.cookies-accepted .cookie-consent {
     font-size: 11px;
 }
 
-.kaminmalka-promo + .table-note {
-    margin-top: 20px;
-}
-
 .footer-col {
     display: flex;
     flex-direction: column;

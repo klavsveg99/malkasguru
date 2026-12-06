@@ -3579,8 +3579,8 @@ body.cookies-accepted .cookie-consent {
     background: var(--bg-soft);
     color: var(--text);
     text-decoration: none;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
     transition: background 0.25s ease;
 }
 
